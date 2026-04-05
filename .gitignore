@@ -1,0 +1,28 @@
+# ===========================
+# AttendAce – .gitignore
+# ===========================
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Node (if added later)
+node_modules/
+npm-debug.log*
+
+# Environment files (NEVER commit secrets)
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.bak
